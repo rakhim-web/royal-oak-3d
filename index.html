@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#08090c">
+  <meta name="description" content="Royal Oak Tourbillon 41 мм в стали и розовом золоте. Рассмотрите циферблат турбийона, корпус и браслет в деталях.">
+  <title>Royal Oak Tourbillon — Audemars Piguet</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%2308090c' stroke='%23d4af7a' stroke-width='3' d='M12 2H28L38 12V28L28 38H12L2 28V12Z'/%3E%3Cpath stroke='%23eee' stroke-width='2' fill='none' d='M11 13L20 20L32 11'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="vendor/gsap.min.js"></script>
+  <script defer src="vendor/ScrollTrigger.min.js"></script>
+  <script defer src="vendor/lenis.min.js"></script>
+  <script defer src="vendor/watch.min.js"></script>
+  <script defer src="studio.js"></script>
+</head>
+<body>
+<svg width="0" height="0" class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+  <symbol id="tiles" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></symbol>
+  <symbol id="lens" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6M7 10.5h7m-3.5-3.5v7"/></symbol>
+</svg>
+<header>
+  <a href="#overview" class="logo" aria-label="Audemars Piguet, в начало">Audemars Piguet<small>Le Brassus</small></a>
+  <nav aria-label="Разделы">
+    <a href="#overview" aria-current="location">Обзор</a>
+    <a href="#dial">Циферблат</a>
+    <a href="#profile">Профиль</a>
+    <a href="#spec">Характеристики</a>
+  </nav>
+  <button class="gallery" data-gallery><svg><use href="#tiles"/></svg>3D-обзор</button>
+</header>
+<main>
+  <div class="story" id="overview">
+    <div class="stage">
+      <div class="light"></div>
+      <div id="studio">
+        <canvas id="watch" tabindex="0" aria-label="Royal Oak Tourbillon. Вращайте мышью или стрелками. Двойное нажатие вернёт исходный ракурс."></canvas>
+        <div class="loading" role="status" aria-live="polite">
+          <span class="dial-loader" aria-hidden="true">
+            <svg viewBox="0 0 90 90">
+              <path d="M29 5H61L85 29V61L61 85H29L5 61V29Z"/>
+              <path class="sweep" pathLength="100" d="M29 5H61L85 29V61L61 85H29L5 61V29Z"/>
+            </svg>
+            <span class="percent">AP</span>
+          </span>
+          <span class="phase">Загрузка модели</span>
+        </div>
+      </div>
+      <section class="scene front" aria-labelledby="title">
+        <div class="copy">
+          <p class="eyebrow">Коллекция с 1972 года</p>
+          <h1 id="title">Royal Oak</h1>
+          <p class="sub">Tourbillon <span></span> 41 мм</p>
+          <div class="config" role="group" aria-label="Материал корпуса">
+            <p>Материал корпуса</p>
+            <div class="options">
+              <button aria-pressed="true"><i></i>Stainless Steel</button>
+              <button aria-pressed="false"><i></i>18k Rose Gold</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="scene dial" id="dial" aria-labelledby="dial-title" inert>
+        <div class="copy">
+          <p class="eyebrow">Циферблат</p>
+          <h2 id="dial-title">Royal Oak<br><em>Tourbillon</em></h2>
+          <p class="description">В положении «6 часов» открывается вид на каретку турбийона. Поверните часы, чтобы рассмотреть мост и шестерни.</p>
+        </div>
+      </section>
+      <section class="scene profile" id="profile" aria-labelledby="profile-title" inert>
+        <div class="copy">
+          <div>
+            <p class="eyebrow">Профиль корпуса</p>
+            <h2 id="profile-title">Грани Royal Oak</h2>
+          </div>
+          <p class="description">Полированные фаски подчёркивают переход от восьмиугольного безеля к звеньям браслета.</p>
+        </div>
+      </section>
+      <button class="circle zoom" data-gallery aria-label="Открыть 3D-просмотр"><svg><use href="#lens"/></svg></button>
+      <button class="reset" hidden>↺ Вернуть ракурс</button>
+      <div class="hotspot" hidden></div>
+      <span class="turn-hint">↔　Потяните, чтобы повернуть</span>
+      <div class="bar">
+        <button class="down"><span class="circle"><svg><use href="#arrow"/></svg></span><span>Листайте вниз</span></button>
+        <div class="paging">
+          <div class="count"><span>01</span><i></i>03</div>
+          <button class="circle prev" aria-label="Предыдущий ракурс"><svg><use href="#arrow"/></svg></button>
+          <button class="circle next" aria-label="Следующий ракурс"><svg><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <section id="spec" aria-labelledby="spec-title">
+    <p class="eyebrow">Характеристики</p>
+    <h2 id="spec-title">Точность в деталях</h2>
+    <div class="grid">
+      <article class="card mech">
+        <svg viewBox="0 0 260 260" aria-hidden="true"><g id="gear"></g></svg>
+        <h3>Турбийон</h3><strong>6 <small>ч</small></strong><p>Окно механизма на циферблате</p>
+      </article>
+      <article class="card power">
+        <svg viewBox="0 0 260 260" aria-hidden="true"><circle cx="130" cy="130" r="112" stroke-dasharray="1 5.87" stroke-width="17"/><circle cx="130" cy="130" r="91" stroke-width="1"/><path d="M130 40V21M222 130H240M130 222V240" stroke-width="3"/></svg>
+        <h3>Размер корпуса</h3><strong>41 <small>мм</small></strong><p>Диаметр корпуса</p>
+      </article>
+      <article class="card depth">
+        <svg viewBox="0 0 240 240" aria-hidden="true"><g id="ripples"></g></svg>
+        <h3>Отделка корпуса</h3><strong>02</strong><p>Сталь и розовое золото</p>
+      </article>
+      <article class="card bezel">
+        <svg viewBox="0 0 260 260" aria-hidden="true"><path d="M83 17H177L243 83V177L177 243H83L17 177V83Z"/><circle cx="130" cy="130" r="85"/><g id="bolts"></g></svg>
+        <h3>Винты безеля</h3><strong>08</strong><p>Шестигранные головки</p>
+      </article>
+    </div>
+    <div class="again">
+      <span>Royal Oak · Tourbillon</span>
+      <a href="#overview">Выбрать материал <svg><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+</main>
+<footer><span>3D-модель · VTX / Sketchfab</span><a href="#overview">Наверх ↑</a></footer>
+<dialog aria-label="Галерея Royal Oak" data-lenis-prevent>
+  <div class="viewer">
+    <div class="photo"></div>
+    <button class="circle close" aria-label="Закрыть галерею" autofocus><svg viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+    <div class="toolbar">
+      <div><small></small><h3 aria-live="polite"></h3></div>
+      <button class="circle magnify" aria-label="Увеличение" aria-pressed="false"><svg><use href="#lens"/></svg></button>
+      <button class="circle prev" aria-label="Предыдущий кадр"><svg><use href="#arrow"/></svg></button>
+      <button class="circle next" aria-label="Следующий кадр"><svg><use href="#arrow"/></svg></button>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
